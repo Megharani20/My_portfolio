@@ -81,50 +81,52 @@ document.addEventListener('DOMContentLoaded', () => {
   const projectDialogContent = document.getElementById('project-dialog-content');
 
   const projectDetailsMap = {
+    'smartbiz': {
+      title: 'SmartBiz — Full-Stack Business Management Platform',
+      pill: 'Full-Stack SMB Platform',
+      description: 'A full-stack SMB management application with a layered Node.js/Express backend (routes → middleware → controllers → services) and a responsive React 19 + TypeScript frontend.',
+      highlights: [
+        'PostgreSQL & Prisma 8 Schema: Designed relational schemas and migrations for Customers, Leads, Bookings, Invoices, Expenses, and Users.',
+        'Security & Validation: Implemented JWT authentication (bcryptjs), role-based access control middleware, and schema-driven request validation with Zod.',
+        'Interactive Analytics: Built data visualizations and dashboards with Recharts, protected client-side routing, and Axios interceptors for session management.'
+      ],
+      techStack: 'React 19, TypeScript, Node.js, Express 5, PostgreSQL, Prisma 8, Zod, JWT, Recharts',
+      repoUrl: 'https://github.com/Megharani20/Smart_biz'
+    },
+    'worktrack': {
+      title: 'WorkTrack AI — Developer Activity Tracker & ERP Sync Agent',
+      pill: 'AI & ERP Automation',
+      description: 'A privacy-first, local-first agent that reconstructs daily and weekly work reports from AI chat history, Git commit logs, and local file changes, grouping them into Completed, In Progress, and Investigated tasks.',
+      highlights: [
+        'Privacy-First Architecture: Added a first-time setup wizard and backend-enforced permission gate so no data is accessed and no network calls are made without user consent.',
+        'Vue 3 + FastAPI Dashboard: Built a responsive Vue 3 + Tailwind CSS review dashboard on FastAPI with editable task cards, edit-locking to protect manual notes, and exports to Excel, PDF, and Markdown.',
+        'ERPNext/Frappe Sync: Automated task sync to ERPNext/Frappe through REST APIs with timeline estimation and task completion; packaged with startup scripts for Linux, macOS, and Windows.'
+      ],
+      techStack: 'Python, FastAPI, SQLite, Vue 3, Tailwind CSS, Frappe/ERPNext REST API',
+      repoUrl: 'https://github.com/Megharani20/TaskgenerationAIAgent'
+    },
+    'expense-tracker': {
+      title: 'Expense & Savings Tracker — Offline-First Mobile App',
+      pill: 'Mobile App (React Native)',
+      description: 'An offline-first mobile application for fast expense logging across categories (Needs, Wants, Savings) and payment methods (UPI, Card, Cash, NetBanking, Wallet) with a live monthly budget tracker.',
+      highlights: [
+        'Smart Reminders & Deep-Linking: Integrated scheduled daily notifications that remind users to log expenses and deep-link directly into the Add Expense screen.',
+        'Weekly Analytics & 50/30/20 Breakdown: Built a Mon–Sun spending chart, peak-day detection, week-over-week comparison, and daily remaining allowance.',
+        'AI Savings Tips & Android Build: Implemented a rule-based overspending detector with optional Gemini 2.5 Flash savings tips; built the installable Android APK with Expo EAS Build.'
+      ],
+      techStack: 'React Native, Expo, TypeScript, AsyncStorage, Gemini 2.5 Flash, Expo EAS Build',
+      repoUrl: 'https://github.com/Megharani20/ExpenseTracker'
+    },
     'hms': {
       title: 'Healthcare ERP & Clinical Workflow Suite',
       pill: 'Production Enterprise System',
-      description: 'A modular, high-reliability Hospital Information & Management System (PeopleHIMS) built to coordinate real-time patient care, physician appointments, shift management, and pharmacy stock balance.',
+      description: 'A modular Hospital Information & Management System built in production at Karthika Consulting & Solutions to coordinate patient care, physician appointments, shift management, and billing.',
       highlights: [
-        'Reception & Patient Token Queue: Engineered dynamic live queue display with Pinia store, supporting fast token calling and doctor assignment.',
-        'Sales Invoicing & Surgical Billing: Architected Python Frappe backend REST APIs handling multi-tier invoice breakdowns, insurance (TPA) calculations, and tax summaries.',
-        'Stock Balance & Pharmacy Tracking: Implemented real-time item availability queries, batch tracking, and inventory reconciliations on MariaDB.',
-        'Design System Adoption: Built reusable Frappe UI and Bootstrap form controls and data tables, eliminating UI discrepancies across 10+ departmental screens.'
+        'Vue.js & TypeScript Interfaces: Translated Figma prototypes into responsive, accessible production components using Frappe UI and Bootstrap.',
+        'Python Frappe REST APIs: Architected backend workflows and RESTful endpoints to automate internal processes and reduce manual data-entry overhead.',
+        'Linux VPS & Docker Deployment: Deployed applications on Linux VPS servers with streamlined release/rollback workflows and Docker containerization.'
       ],
-      techStack: 'Vue.js 3, TypeScript, Python, Frappe Framework, MariaDB, Pinia, REST APIs, Linux VPS Deployment'
-    },
-    'worktrack': {
-      title: 'WorkTrack — Activity & Workflow Telemetry',
-      pill: 'Automation & Agent Telemetry',
-      description: 'A robust internal monitoring and developer workflow tracking tool that records productivity heartbeats, project check-ins, and activity logs without intrusive surveillance or heavy SaaS subscriptions.',
-      highlights: [
-        'Lightweight Background Worker: Python daemon tracking system metrics and task progress with low memory footprint (<20MB).',
-        'Secure Remote Tunnels: Integrated Cloudflare Tunnel infrastructure to transmit status reports securely without opening public inbound router ports.',
-        'Real-time Dashboard: Clean reporting interface displaying team activities, timestamp logs, and automated work session recaps.'
-      ],
-      techStack: 'Python 3, SQLite / MySQL, Cloudflare Tunnels, REST APIs, Linux Daemon, Shell Scripts'
-    },
-    'events': {
-      title: 'Event Organizer Booking Platform',
-      pill: 'Full-Stack Marketplace',
-      description: 'A full-scale booking web application designed to connect individuals and corporate clients with verified event planners, caterers, and venues.',
-      highlights: [
-        'Tri-Portal Architecture: Dedicated user journeys for Event Attendees, Corporate Clients, and Registered Event Organizers.',
-        'Normalized Database Design: Designed a 3NF relational MySQL schema handling concurrent booking schedules, conflict prevention, and invoice generation.',
-        'Review & Rating Engine: Transparent customer feedback mechanism to incentivize quality vendor service and bolster platform trustworthiness.'
-      ],
-      techStack: 'HTML5, CSS3, JavaScript, PHP, MySQL, Apache Web Server, Responsive UI'
-    },
-    'design-system': {
-      title: 'Enterprise UI Component System & Tokens',
-      pill: 'Design Systems & UI/UX',
-      description: 'A centralized UI component architecture bridging design tokens in Figma with production Vue.js components, ensuring consistency across high-complexity administrative dashboards.',
-      highlights: [
-        'Figma to Code Pipeline: Formulated atomic design guidelines (colors, typography scales, spacing tokens) and mapped them directly into CSS Custom Properties.',
-        '40% Less Redundant CSS: Replaced fragmented ad-hoc styles with standardized table grids, modal popovers, form controls, and status pills.',
-        'Accessibility (WCAG 2.1 AA): Ensured focus rings, semantic landmark structures, ARIA tags, and keyboard navigable menus were standard out of the box.'
-      ],
-      techStack: 'Figma, Vue.js, Frappe UI, Bootstrap, CSS Custom Properties, TypeScript'
+      techStack: 'Vue.js, TypeScript, Python, Frappe Framework, MariaDB, REST APIs, Docker, Linux VPS'
     }
   };
 
@@ -138,6 +140,13 @@ document.addEventListener('DOMContentLoaded', () => {
         projectDialogPill.textContent = projectData.pill;
         
         let highlightsHtml = projectData.highlights.map(h => `<li>${h}</li>`).join('');
+        let repoHtml = projectData.repoUrl
+          ? `<div style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle);">
+               <a href="${projectData.repoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                 View Source on GitHub ↗
+               </a>
+             </div>`
+          : '';
 
         projectDialogContent.innerHTML = `
           <p class="project-modal-desc">${projectData.description}</p>
@@ -155,6 +164,7 @@ document.addEventListener('DOMContentLoaded', () => {
               ${projectData.techStack.split(', ').map(t => `<span class="tag tag-primary">${t}</span>`).join('')}
             </div>
           </div>
+          ${repoHtml}
         `;
 
         projectDialog.showModal();
