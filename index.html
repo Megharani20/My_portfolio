@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Megharani Devadiga | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Megharani Devadiga - Full Stack Developer specializing in JavaScript, TypeScript, Vue.js, Python, Frappe Framework, and modern UI/UX design systems.">
+  <meta name="keywords" content="Megharani Devadiga, Full Stack Developer, Vue.js, Python, Frappe Framework, TypeScript, Bangalore, Frontend Developer, Backend Developer">
+  <meta name="author" content="Megharani Devadiga">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Megharani Devadiga | Full Stack Developer">
+  <meta property="og:description" content="Full Stack Developer with 2+ years experience building production apps with Vue.js, Python, and Frappe Framework.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon / Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#" class="brand-logo" aria-label="Megharani Devadiga Home">
+        <span class="logo-badge">MD</span>
+        <span class="logo-text">Megharani<span class="accent-dot">.</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action items -->
+      <div class="header-actions">
+        <!-- Recruiter Quick Summary Pill -->
+        <button id="recruiter-sheet-btn" class="btn btn-pill-highlight" aria-haspopup="dialog">
+          <span class="pulse-icon"></span>
+          Recruiter 30s View
+        </button>
+
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light theme" title="Toggle theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Resume Download -->
+        <a href="Megharani_Devadiga_Resume_Updated.docx" download="Megharani_Devadiga_Resume.docx" class="btn btn-outline btn-sm resume-btn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <ul class="mobile-nav-links">
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#education" class="mobile-nav-link">Education</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        <li class="mobile-action-item">
+          <a href="Megharani_Devadiga_Resume_Updated.docx" download="Megharani_Devadiga_Resume.docx" class="btn btn-primary w-full">
+            Download Resume (.docx)
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-background-glow"></div>
+      <div class="container hero-container">
+        
+        <div class="hero-content">
+          <div class="availability-badge">
+            <span class="pulse-indicator"></span>
+            <span>Available for Full-Time Roles • Bangalore / Remote</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Megharani Devadiga</span>
+            <br>
+            <span class="hero-subtitle">Full Stack Developer</span>
+          </h1>
+
+          <p class="hero-lead">
+            Crafting scalable enterprise workflows, high-performance web applications, and thoughtful design systems. 
+            <strong>2+ years of production experience</strong> delivering end-to-end features with <strong>Vue.js</strong>, <strong>TypeScript</strong>, <strong>Python</strong>, and the <strong>Frappe Framework</strong>—from Figma prototype to Linux VPS deployment.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            
+            <button id="open-recruiter-modal-hero" class="btn btn-outline btn-lg">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+              <span>Recruiter Cheat Sheet</span>
+            </button>
+
+            <a href="Megharani_Devadiga_Resume_Updated.docx" download="Megharani_Devadiga_Resume.docx" class="btn btn-ghost btn-lg">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <!-- Quick Connect Links -->
+          <div class="hero-social-links">
+            <a href="https://linkedin.com/in/megharani-devadiga-416b90221" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/Megharani20" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub Profile">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <button class="copy-pill-btn" data-copy="megharanipd@gmail.com" title="Click to copy email">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>megharanipd@gmail.com</span>
+              <span class="copy-badge">Copy</span>
+            </button>
+            <button class="copy-pill-btn" data-copy="+919900351424" title="Click to copy phone number">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>+91 9900351424</span>
+              <span class="copy-badge">Copy</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Hero Architecture Card / Interactive Console -->
+        <div class="hero-visual">
+          <div class="code-terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="terminal-title">megharani-stack.config.ts</span>
+              <span class="terminal-lang">TypeScript</span>
+            </div>
+
+            <div class="terminal-body">
+              <pre><code><span class="token-keyword">export const</span> <span class="token-function">developerProfile</span> = {
+  <span class="token-property">name</span>: <span class="token-string">"Megharani Devadiga"</span>,
+  <span class="token-property">title</span>: <span class="token-string">"Full Stack Developer"</span>,
+  <span class="token-property">experience</span>: <span class="token-string">"2+ Years Production"</span>,
+  <span class="token-property">location</span>: <span class="token-string">"Bangalore, India"</span>,
+  <span class="token-property">workflowPipeline</span>: [
+    <span class="token-string">"Figma UI/UX & Wireframing"</span>,
+    <span class="token-string">"Vue.js 3 / TypeScript Frontends"</span>,
+    <span class="token-string">"Frappe Framework & Python APIs"</span>,
+    <span class="token-string">"MariaDB / MySQL Data Schemas"</span>,
+    <span class="token-string">"Linux VPS Deployments"</span>
+  ],
+  <span class="token-property">coreCompetency</span>: <span class="token-string">"End-to-End Feature Ownership"</span>,
+  <span class="token-property">hiringStatus</span>: <span class="token-boolean">true</span> <span class="token-comment">// Ready for immediate impact</span>
+};</code></pre>
+            </div>
+
+            <div class="terminal-footer">
+              <div class="pipeline-flow">
+                <span class="flow-step">Figma</span>
+                <span class="flow-arrow">➔</span>
+                <span class="flow-step">Vue / TS</span>
+                <span class="flow-arrow">➔</span>
+                <span class="flow-step">Python / Frappe</span>
+                <span class="flow-arrow">➔</span>
+                <span class="flow-step">Linux VPS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- KEY IMPACT METRICS STRIP -->
+    <section class="metrics-section" aria-label="Key Performance Indicators">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-number">2+</div>
+            <div class="metric-label">Years Production Experience</div>
+            <div class="metric-sub">Shipping real enterprise systems</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-number">100%</div>
+            <div class="metric-label">Feature Ownership</div>
+            <div class="metric-sub">Figma ➔ Frontend ➔ API ➔ VPS</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-number">8.6</div>
+            <div class="metric-label">MCA Masters CGPA</div>
+            <div class="metric-sub">Strong CS & Statistics foundation</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-number">10+</div>
+            <div class="metric-label">Complex Workflows Shipped</div>
+            <div class="metric-sub">Dashboards, Queues & Billing</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Bridging Design, Frontend, and Backend Logic</h2>
+          <p class="section-desc">
+            An engineer who thrives at the intersection of clean user experiences and dependable backend architecture.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card highlight-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3>End-to-End Product Engineering</h3>
+            <p>
+              I don't just build UI components or write isolated API endpoints. I own modules from conceptual user flows and Figma prototypes down to database schema normalization, REST endpoints, and Linux server deployment. This cuts out back-and-forth friction and speeds up delivery.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Modern JavaScript & TypeScript Craft</h3>
+            <p>
+              Proficient in Vue.js (Composition API, Pinia, Vue Router) and modern React.js. I structure UI components for reusability, strict accessibility (WCAG), and responsive ergonomics across desktop, tablet, and mobile displays.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                <line x1="6" y1="18" x2="6.01" y2="18"></line>
+              </svg>
+            </div>
+            <h3>Frappe, Python & Scalable Backends</h3>
+            <p>
+              Deep experience working with Frappe Framework (Python) to build complex business logic, custom DocTypes, background jobs, and RESTful APIs, coupled with MariaDB and MySQL relational querying. Currently actively building projects in Node.js & Express.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9"></path>
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+              </svg>
+            </div>
+            <h3>Design Systems & UI/UX Literacy</h3>
+            <p>
+              I leverage Figma for wireframing and prototyping, then convert them directly into scalable design systems using Frappe UI and Bootstrap. Engineering feasible, elegant designs without waiting on a separate design team.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE SECTION -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Career Journey</span>
+          <h2 class="section-title">Production Experience</h2>
+          <p class="section-desc">Real-world results building mission-critical business software.</p>
+        </div>
+
+        <div class="experience-timeline">
+          <!-- Current Position -->
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="experience-card">
+                <div class="exp-header">
+                  <div>
+                    <span class="exp-company">Karthika Consulting & Solutions Pvt. Ltd.</span>
+                    <h3 class="exp-role">Full Stack Developer</h3>
+                    <div class="exp-location">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                      </svg>
+                      <span>Bangalore, India</span>
+                    </div>
+                  </div>
+                  <div class="exp-period-badge">
+                    <span>Aug 2024 – Present</span>
+                  </div>
+                </div>
+
+                <div class="exp-body">
+                  <ul class="exp-bullet-list">
+                    <li>
+                      <strong>End-to-End Feature Ownership:</strong> Designed wireframes, clickable prototypes, and user flows in Figma, then independently engineered and delivered them as production components in <strong>Vue.js</strong> and <strong>TypeScript</strong>.
+                    </li>
+                    <li>
+                      <strong>Enterprise Backend & REST APIs:</strong> Architected and maintained backend workflows on the <strong>Frappe Framework (Python)</strong> and custom REST APIs, automating internal operations and significantly cutting manual data-entry overhead.
+                    </li>
+                    <li>
+                      <strong>Autonomous Design & Tech Decisions:</strong> Made balanced trade-off decisions between user experience, visual consistency, and technical feasibility without relying on an external design team.
+                    </li>
+                    <li>
+                      <strong>Linux VPS Deployments:</strong> Configured and deployed applications on Linux Virtual Private Servers (VPS), standardizing release rollouts and minimizing application downtime.
+                    </li>
+                    <li>
+                      <strong>Design System Standardization:</strong> Consolidated and maintained a unified design system using <strong>Frappe UI</strong> and <strong>Bootstrap</strong> across multiple product modules, eliminating CSS duplication and design drift.
+                    </li>
+                    <li>
+                      <strong>Agile Collaboration:</strong> Actively collaborated in cross-functional Agile sprints, conducting GitHub code reviews, tracking sprint deliverables, and upholding clean coding standards.
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="exp-tech-tags">
+                  <span class="tag">Vue.js</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">Frappe Framework</span>
+                  <span class="tag">REST APIs</span>
+                  <span class="tag">MariaDB / MySQL</span>
+                  <span class="tag">Linux VPS</span>
+                  <span class="tag">Figma</span>
+                  <span class="tag">Agile / Git</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Featured Work</span>
+          <h2 class="section-title">Projects & Systems Built</h2>
+          <p class="section-desc">A selection of enterprise workflows, portals, and full-stack solutions.</p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="project-filter-bar" role="tablist" aria-label="Project Categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full Stack & ERP</button>
+          <button class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend & UI/UX</button>
+          <button class="filter-btn" data-filter="backend" role="tab" aria-selected="false">Backend & Systems</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Healthcare ERP & Dashboards -->
+          <article class="project-card" data-category="fullstack frontend">
+            <div class="project-card-header">
+              <div class="project-badge">Enterprise Production</div>
+              <div class="project-links">
+                <button class="btn-icon view-project-details" data-project="hms" title="View Architecture Details" aria-label="View Healthcare ERP details">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <h3 class="project-title">Healthcare ERP & Clinical Workflow Suite</h3>
+            <p class="project-summary">
+              A comprehensive hospital management and clinical operations system featuring reception queue management, doctor shift allocation, sales invoicing, and real-time inventory tracking.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>Reception & Token Dashboard:</strong> Live queue monitoring with state management (Pinia)</span>
+              </div>
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>Billing & Stock Balances:</strong> Frappe backend endpoints for fast ledger reconciliations</span>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span class="tag">Vue.js 3</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Python</span>
+              <span class="tag">Frappe Framework</span>
+              <span class="tag">MariaDB</span>
+              <span class="tag">Vite</span>
+            </div>
+
+            <button class="btn btn-outline btn-sm w-full view-project-details" data-project="hms">
+              Inspect Architecture & Details
+            </button>
+          </article>
+
+          <!-- Project 2: WorkTrack Activity & Monitoring -->
+          <article class="project-card" data-category="fullstack backend">
+            <div class="project-card-header">
+              <div class="project-badge">Automation & Telemetry</div>
+              <div class="project-links">
+                <button class="btn-icon view-project-details" data-project="worktrack" title="View WorkTrack Details" aria-label="View WorkTrack details">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <h3 class="project-title">WorkTrack — Activity & Workflow Telemetry</h3>
+            <p class="project-summary">
+              Lightweight activity tracking agent and management dashboard designed to report developer task updates, system heartbeats, and time logs seamlessly via background daemon and secure tunnel pipelines.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>Background Agent:</strong> Cross-platform Python worker tracking active logs</span>
+              </div>
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>Secure Remote Access:</strong> Integrated Cloudflare Tunnel daemon for zero-port exposure</span>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">SQLite / MySQL</span>
+              <span class="tag">Cloudflare Tunnels</span>
+              <span class="tag">Bash</span>
+            </div>
+
+            <button class="btn btn-outline btn-sm w-full view-project-details" data-project="worktrack">
+              Inspect Architecture & Details
+            </button>
+          </article>
+
+          <!-- Project 3: Event Organizer Booking Platform -->
+          <article class="project-card" data-category="fullstack backend">
+            <div class="project-card-header">
+              <div class="project-badge">Full-Stack Web App</div>
+              <div class="project-links">
+                <button class="btn-icon view-project-details" data-project="events" title="View Event Platform Details" aria-label="View Event Platform details">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <h3 class="project-title">Event Organizer Booking Platform</h3>
+            <p class="project-summary">
+              A dynamic marketplace platform connecting event planners with customers. Features custom searching, organizer comparison, real-time booking schedules, and a multi-tiered feedback mechanism.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>3 Core User Portals:</strong> Distinct role-based interfaces for Events, Users, and Organizers</span>
+              </div>
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>Normalized MySQL Schema:</strong> Optimized queries for high-volume booking records</span>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span class="tag">HTML5 / CSS3</span>
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Responsive UI</span>
+            </div>
+
+            <button class="btn btn-outline btn-sm w-full view-project-details" data-project="events">
+              Inspect Architecture & Details
+            </button>
+          </article>
+
+          <!-- Project 4: Unified Design System & Component Library -->
+          <article class="project-card" data-category="frontend">
+            <div class="project-card-header">
+              <div class="project-badge">Design Systems & UI/UX</div>
+              <div class="project-links">
+                <button class="btn-icon view-project-details" data-project="design-system" title="View Design System Details" aria-label="View Design System details">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <h3 class="project-title">Enterprise UI Component System & Tokens</h3>
+            <p class="project-summary">
+              A standardized UI component library created from Figma designs, unifying UI components, typography, color tokens, and accessible form controls across multiple production modules.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>Figma to Code:</strong> Pixel-perfect translation of wireframes into Vue.js reusable components</span>
+              </div>
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span><strong>Zero Redundancy:</strong> Reduced CSS boilerplate by 40% across multi-page workflows</span>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span class="tag">Figma</span>
+              <span class="tag">Vue.js</span>
+              <span class="tag">Frappe UI</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">CSS Variables</span>
+            </div>
+
+            <button class="btn btn-outline btn-sm w-full view-project-details" data-project="design-system">
+              Inspect Architecture & Details
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Technical Skill Matrix</h2>
+          <p class="section-desc">Technologies and tools I use to take ideas from whiteboard to production.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Card 1: Frontend -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="cat-icon cat-frontend">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <h3>Frontend Engineering</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill highlighted">Vue.js (Vue 3 / Composition)</span>
+              <span class="skill-pill highlighted">TypeScript</span>
+              <span class="skill-pill highlighted">JavaScript (ES6+)</span>
+              <span class="skill-pill">React.js</span>
+              <span class="skill-pill">HTML5 & Semantic Web</span>
+              <span class="skill-pill">CSS3 & Responsive Design</span>
+              <span class="skill-pill">Frappe UI</span>
+              <span class="skill-pill">Bootstrap</span>
+              <span class="skill-pill">Pinia / State Management</span>
+              <span class="skill-pill">Vite Build Tooling</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 2: Backend -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="cat-icon cat-backend">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </div>
+              <h3>Backend & Frameworks</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill highlighted">Frappe Framework</span>
+              <span class="skill-pill highlighted">Python</span>
+              <span class="skill-pill highlighted">REST API Design</span>
+              <span class="skill-pill">Node.js (Hands-on API projects)</span>
+              <span class="skill-pill">Java (OOPs & Exceptions)</span>
+              <span class="skill-pill">Authentication & RBAC</span>
+              <span class="skill-pill">Business Logic Workflows</span>
+              <span class="skill-pill">Webhooks & Background Jobs</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 3: Databases & DevOps -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="cat-icon cat-database">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <h3>Databases & Infrastructure</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill highlighted">MariaDB</span>
+              <span class="skill-pill highlighted">MySQL</span>
+              <span class="skill-pill highlighted">Linux / VPS Server Deployment</span>
+              <span class="skill-pill">Schema Normalization</span>
+              <span class="skill-pill">Git & GitHub Workflows</span>
+              <span class="skill-pill">CI/CD Fundamentals</span>
+              <span class="skill-pill">AWS (EC2, S3, RDS - Expanding)</span>
+              <span class="skill-pill">VS Code & Linux CLI</span>
+            </div>
+          </div>
+
+          <!-- Skill Card 4: Design & Delivery -->
+          <div class="skill-category-card">
+            <div class="skill-cat-header">
+              <div class="cat-icon cat-design">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                  <path d="M2 2l7.586 7.586"></path>
+                  <circle cx="11" cy="11" r="2"></circle>
+                </svg>
+              </div>
+              <h3>Design Systems & Delivery</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-pill highlighted">Figma (Prototyping & Flows)</span>
+              <span class="skill-pill highlighted">Design Systems Creation</span>
+              <span class="skill-pill">User Flow Architecture</span>
+              <span class="skill-pill">Accessibility (WCAG)</span>
+              <span class="skill-pill">Agile / Scrum Cycles</span>
+              <span class="skill-pill">Pull Request Code Reviews</span>
+              <span class="skill-pill">AI-Assisted Dev (Copilot, ChatGPT)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS SECTION -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Foundation</span>
+          <h2 class="section-title">Education & Certifications</h2>
+          <p class="section-desc">Academic excellence rooted in computer science and quantitative statistics.</p>
+        </div>
+
+        <div class="edu-grid">
+          <!-- Degrees -->
+          <div class="edu-column">
+            <h3 class="column-subtitle">Academic Qualifications</h3>
+            
+            <div class="academic-card">
+              <div class="academic-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div class="academic-info">
+                <div class="degree-title">Master of Computer Applications (MCA)</div>
+                <div class="institution">KLE's M.S. Sheshgiri College of Engineering & Technology, Belgaum</div>
+                <div class="grade-badge">CGPA: 8.6 / 10 • Graduated 2022</div>
+                <p class="degree-note">Advanced coursework in Software Engineering, Relational Database Systems, Object-Oriented Programming, and Web Architectures.</p>
+              </div>
+            </div>
+
+            <div class="academic-card">
+              <div class="academic-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </div>
+              <div class="academic-info">
+                <div class="degree-title">Bachelor of Science (B.Sc. Statistics)</div>
+                <div class="institution">Rani Chennamma University, Belgaum</div>
+                <div class="grade-badge">Score: 80% • Graduated 2020</div>
+                <p class="degree-note">In-depth statistical modeling, probability theory, data analysis, and mathematical logic.</p>
+              </div>
+            </div>
+
+            <div class="academic-card">
+              <div class="academic-icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <div class="academic-info">
+                <div class="degree-title">Pre-University Course (Computer Science)</div>
+                <div class="institution">Shree G.M.K. PU College, Badami</div>
+                <div class="grade-badge">Score: 76.16% • Graduated 2017</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Professional Certifications -->
+          <div class="certs-column">
+            <h3 class="column-subtitle">Professional Certifications</h3>
+
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-badge-tag">Frontend</div>
+                <div class="cert-details">
+                  <h4>React.js</h4>
+                  <div class="cert-issuer">NamasteDev • Akshay Saini</div>
+                  <p>In-depth functional React, hooks, custom reconciler fundamentals, and modern state architecture.</p>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-badge-tag">Security</div>
+                <div class="cert-details">
+                  <h4>Cybersecurity Fundamentals</h4>
+                  <div class="cert-issuer">IBM</div>
+                  <p>Web security principles, vulnerability assessment, secure API communications, and threat protection.</p>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-badge-tag">Web Core</div>
+                <div class="cert-details">
+                  <h4>Web Development Fundamentals</h4>
+                  <div class="cert-issuer">IBM</div>
+                  <p>HTML5 semantics, modern CSS3 layout engines, client-side JavaScript architecture, and responsive styling.</p>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-badge-tag">Backend</div>
+                <div class="cert-details">
+                  <h4>Java (OOPs & Exception Handling)</h4>
+                  <div class="cert-issuer">Manipal Institute</div>
+                  <p>Object-oriented paradigms, class inheritance, polymorphism, custom exception hierarchies, and robust memory handling.</p>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-badge-tag">Analytics</div>
+                <div class="cert-details">
+                  <h4>Data Analytics & Visualization</h4>
+                  <div class="cert-issuer">Accenture (Job Simulation)</div>
+                  <p>Data modeling, executive storytelling, business metric tracking, and analytical chart synthesis.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Languages & Beyond -->
+            <div class="languages-box">
+              <div class="lang-title">Spoken Languages & Interests</div>
+              <div class="lang-tags">
+                <span class="lang-badge">English (Professional)</span>
+                <span class="lang-badge">Kannada (Native)</span>
+                <span class="lang-badge">Hindi (Conversational)</span>
+              </div>
+              <div class="interests-line">
+                <span>Interests:</span> Emerging Tech, Open Source, Photography & Visual Editing.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card-wrapper">
+          <div class="contact-glow"></div>
+          
+          <div class="contact-card">
+            <div class="contact-info-col">
+              <span class="section-tag">Let's Connect</span>
+              <h2 class="contact-heading">Ready to bring end-to-end execution to your engineering team?</h2>
+              <p class="contact-desc">
+                I am actively seeking Full Stack Developer roles where I can build production systems, design polished UIs, and engineer resilient backends.
+              </p>
+
+              <div class="contact-channels">
+                <div class="channel-row">
+                  <div class="channel-icon">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="channel-label">Email Address</div>
+                    <a href="mailto:megharanipd@gmail.com" class="channel-val">megharanipd@gmail.com</a>
+                  </div>
+                  <button class="btn btn-ghost btn-sm copy-inline-btn" data-copy="megharanipd@gmail.com" title="Copy email">Copy</button>
+                </div>
+
+                <div class="channel-row">
+                  <div class="channel-icon">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="channel-label">Phone & WhatsApp</div>
+                    <a href="tel:+919900351424" class="channel-val">+91 9900351424</a>
+                  </div>
+                  <button class="btn btn-ghost btn-sm copy-inline-btn" data-copy="+919900351424" title="Copy phone">Copy</button>
+                </div>
+
+                <div class="channel-row">
+                  <div class="channel-icon">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="channel-label">Location</div>
+                    <span class="channel-val">Bangalore, Karnataka, India</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="social-btn-row">
+                <a href="https://linkedin.com/in/megharani-devadiga-416b90221" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  LinkedIn Profile
+                </a>
+                <a href="https://github.com/Megharani20" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  GitHub Profile
+                </a>
+              </div>
+            </div>
+
+            <!-- Direct Quick Message Form -->
+            <div class="contact-form-col">
+              <form id="contact-form" class="direct-contact-form">
+                <h3 class="form-title">Send a Quick Message</h3>
+                
+                <div class="form-group">
+                  <label for="contact-name">Your Name / Company</label>
+                  <input type="text" id="contact-name" name="name" required placeholder="e.g. Sarah / TechCorp" class="form-input">
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Your Email Address</label>
+                  <input type="email" id="contact-email" name="email" required placeholder="name@company.com" class="form-input">
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message">Opportunity / Message</label>
+                  <textarea id="contact-message" name="message" rows="4" required placeholder="Hi Megharani, we'd love to talk to you about a Full Stack role at..." class="form-input form-textarea"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg w-full">
+                  <span>Send Direct Email</span>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-left">
+        <span class="footer-logo">Megharani Devadiga</span>
+        <p class="footer-tagline">Full Stack Developer • Vue.js, TypeScript, Python & Frappe</p>
+      </div>
+      
+      <div class="footer-center">
+        <ul class="footer-nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-right">
+        <a href="Megharani_Devadiga_Resume_Updated.docx" download="Megharani_Devadiga_Resume.docx" class="btn btn-ghost btn-sm">
+          Download Resume (.docx)
+        </a>
+        <div class="copyright-text">
+          &copy; <span id="current-year">2026</span> Megharani Devadiga. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- RECRUITER 30-SECOND CHEAT SHEET MODAL (Native <dialog> with closedby="any") -->
+  <dialog id="recruiter-dialog" class="custom-modal" closedby="any" aria-labelledby="recruiter-dialog-title">
+    <div class="modal-wrapper">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <div class="modal-pill">Recruiter Quick-View</div>
+          <h2 id="recruiter-dialog-title" class="modal-title">Hiring Manager Cheat Sheet</h2>
+        </div>
+        <button id="close-recruiter-dialog-btn" class="modal-close-btn" aria-label="Close dialog">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="quick-facts-grid">
+          <div class="quick-fact-item">
+            <span class="fact-label">Candidate Name</span>
+            <span class="fact-value">Megharani Devadiga</span>
+          </div>
+          <div class="quick-fact-item">
+            <span class="fact-label">Target Positions</span>
+            <span class="fact-value">Full Stack Developer, Frontend (Vue/React), Backend (Python/Node)</span>
+          </div>
+          <div class="quick-fact-item">
+            <span class="fact-label">Total Experience</span>
+            <span class="fact-value highlight-fact">2+ Years (Aug 2024 – Present)</span>
+          </div>
+          <div class="quick-fact-item">
+            <span class="fact-label">Current Location</span>
+            <span class="fact-value">Bangalore, Karnataka, India</span>
+          </div>
+          <div class="quick-fact-item">
+            <span class="fact-label">Work Preference</span>
+            <span class="fact-value">On-Site (Bangalore), Hybrid, or Remote</span>
+          </div>
+          <div class="quick-fact-item">
+            <span class="fact-label">Availability / Notice</span>
+            <span class="fact-value highlight-fact">Open for Immediate / Flexible Transition</span>
+          </div>
+        </div>
+
+        <div class="recruiter-section">
+          <h3>Top 3 Engineering Highlights</h3>
+          <ul class="recruiter-check-list">
+            <li>
+              <strong>1. Complete End-to-End Ownership:</strong> Can translate user requirements directly into Figma wireframes, build high-responsiveness Vue 3 / TS components, create Python Frappe REST APIs, and deploy on Linux VPS without needing multiple handoffs.
+            </li>
+            <li>
+              <strong>2. Enterprise Systems Expertise:</strong> Real-world experience building mission-critical hospital workflows (patient queues, doctor shift scheduling, multi-tier billing, inventory management).
+            </li>
+            <li>
+              <strong>3. Strong Academic Foundation:</strong> Master of Computer Applications (MCA) with an 8.6 CGPA + Bachelor of Science in Statistics (80%).
+            </li>
+          </ul>
+        </div>
+
+        <div class="recruiter-section">
+          <h3>Core Technical Arsenal</h3>
+          <div class="recruiter-stack-tags">
+            <span class="tag tag-primary">Vue.js 3</span>
+            <span class="tag tag-primary">TypeScript</span>
+            <span class="tag tag-primary">Python</span>
+            <span class="tag tag-primary">Frappe Framework</span>
+            <span class="tag tag-primary">REST APIs</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">MariaDB / MySQL</span>
+            <span class="tag">Linux VPS</span>
+            <span class="tag">Figma UI/UX</span>
+            <span class="tag">Git & CI/CD</span>
+          </div>
+        </div>
+
+        <div class="recruiter-contact-strip">
+          <a href="mailto:megharanipd@gmail.com" class="btn btn-primary btn-sm">
+            Email Candidate
+          </a>
+          <a href="tel:+919900351424" class="btn btn-outline btn-sm">
+            Call (+91 9900351424)
+          </a>
+          <a href="Megharani_Devadiga_Resume_Updated.docx" download="Megharani_Devadiga_Resume.docx" class="btn btn-ghost btn-sm">
+            Download Resume (.docx)
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- PROJECT DEEP-DIVE MODAL (Native <dialog> with closedby="any") -->
+  <dialog id="project-dialog" class="custom-modal" closedby="any" aria-labelledby="project-dialog-title">
+    <div class="modal-wrapper">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <div id="project-dialog-pill" class="modal-pill">Architecture Deep-Dive</div>
+          <h2 id="project-dialog-title" class="modal-title">Project Title</h2>
+        </div>
+        <button id="close-project-dialog-btn" class="modal-close-btn" aria-label="Close dialog">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="project-dialog-content">
+        <!-- Injected via JavaScript based on selected project -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Floating Quick Action Button -->
+  <div class="floating-actions">
+    <button id="scroll-to-top" class="floating-btn" aria-label="Back to top" title="Back to top" hidden>
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="12" y1="19" x2="12" y2="5"></line>
+        <polyline points="5 12 12 5 19 12"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
